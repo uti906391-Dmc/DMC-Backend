@@ -1,0 +1,6 @@
+{
+"Outward Entry":["Import Ref *","Outward No","Category *","Originating Office *","Destination Office","Department","Sender Name","Receiver Name","Dispatch Date","Courier","Consignment No","Weight","Total Cost","Status *","Destination Received Date","Destination Received Time","Received By","Remarks","Destination Remarks","Other Courier","Other Office"],
+"PAN Card Details":["Import Ref *","Name *","City","Coupon No","Receive Date"],
+"Bulk Item Details":["Import Ref *","Name *","City","Given To"],
+"Hardware Item Details":["Import Ref *","Item Name *","Serial No","Responsible Person"]
+}
